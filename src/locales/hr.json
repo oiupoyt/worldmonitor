@@ -1485,7 +1485,8 @@
         "fuelShortages": "Nestašice goriva",
         "liveTankers": "Pozicije tankera uživo",
         "hormuzBypass": "Obilazak Hormuza STS",
-        "aiLabs": "AI laboratoriji za istraživanje"
+        "aiLabs": "AI laboratoriji za istraživanje",
+        "allDataCenters": "Svi podatkovni centri"
       },
       "tooltip": {
         "earthquake": "Zemljotres",
@@ -1689,7 +1690,8 @@
           "notamAirspace": "Privremena ograničenja letenja i ograničeni, opasni i zabranjeni zračni prostor prema FAA NOTAM-ima, koji su trenutno na snazi ili počinju u roku od 24 sata",
           "no2Activity": "Smjer NO2 aktivnosti iz Sentinel-5P za 167 zemalja i 32 industrijska klastera: najnoviji 56-dnevni prozor u odnosu na iste datume prethodnih godina, nakon mrtve zone od 10 %. Sadrži izmijenjene podatke Copernicus Sentinel.",
           "reservoirLevels": "Razina vodene površine strateških akumulacija i jezera iz satelitskog lidara NASA ICESat-2, u usporedbi s uobičajenom razinom za mjesec. NASA objavljuje svaki prelet otprilike dva mjeseca nakon mjerenja.",
-          "techAILabs": "Korporativni, sveučilišni, vladini i neprofitni AI laboratoriji za istraživanje"
+          "techAILabs": "Korporativni, sveučilišni, vladini i neprofitni AI laboratoriji za istraživanje",
+          "allDataCenters": "Svi podatkovni centri za koje imamo lokaciju, ne samo AI lokacije: mapa волонтера OpenStreetMap-a plus PNNL 2026 dataset (lokacije i IT snaga od 451 Research od S&P Global). Pokrivenost je nejednolike po državama"
         },
         "notes": {
           "timeAffects": "Utječe na: Zemljotresi, Vrijeme, Protesti, Prekidi"
@@ -4628,6 +4630,18 @@
       "parent": "MATIČNA ORGANIZACIJA",
       "focusAreas": "PODRUČJA FOKUSA",
       "labsCount": "{{count}} LABORATORIJA"
+    },
+    "allDataCenter": {
+      "title": "Podatkovni centar",
+      "unnamed": "Neimenovani podatkovni centar",
+      "operator": "OPERATOR",
+      "country": "DRŽAVA",
+      "itPower": "IT SNAGA",
+      "powerSource": "451 Research",
+      "noteOsm": "Mapiran od strane волонтera OpenStreetMap-a. Pokrivenost je nejednolike po državama, a navođenje ovdje ne govori što se nalazi unutar.",
+      "note451": "Lokacija iz istraživačkog dataseta; nema imena. Pokrivenost je nejednolike po državama.",
+      "viewOnOsm": "Prikazi na OpenStreetMap-u",
+      "dataset": "PNNL Global Data Center Environmental Footprint dataset (CC BY 4.0)"
     }
   },
   "signals": {

@@ -813,6 +813,18 @@ const PROVIDER_OVERRIDES = {
     attribution: 'U.S. Commodity Futures Trading Commission (CFTC), Commitments of Traders.',
     status: 'reviewed',
   },
+  'qlever.dev': {
+    provider: 'OpenStreetMap (via QLever)',
+    license: 'ODbL 1.0; credit "© OpenStreetMap contributors" and link https://www.openstreetmap.org/copyright',
+    attribution: '© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Data centre extract queried through the QLever OpenStreetMap planet endpoint.',
+    status: 'reviewed',
+  },
+  'zenodo.org': {
+    provider: 'PNNL Global Data Center Environmental Footprint and Heat Island Dataset (451 Research by S&P Global)',
+    license: 'CC BY 4.0 (https://doi.org/10.5281/zenodo.23955405). Locations and IT power reprinted with permission of S&P Global on condition that they stay on the free tier',
+    attribution: 'Locations and IT power: 451 Research by S&P Global. Copyright © 2026 S&P Global and/or its Affiliates. All Rights Reserved. Reprinted with permission of S&P Global. Dataset: Chakraborty, PNNL, 2026.',
+    status: 'reviewed',
+  },
   'www.sciencebase.gov': {
     provider: 'USGS ScienceBase (Mineral Commodity Summaries)',
     license: 'U.S. government public-domain mineral statistics (USGS MCS data release)',
@@ -1386,9 +1398,10 @@ export const PROVIDER_IDENTITY_REVIEW = Object.freeze({
   // apex Google News host with its direct www. feed host for Arab News, Citi
   // Newsroom, CP24, CTV News, Haaretz, Jakarta Post and Kathimerini (terms
   // review unchanged).
+  // All Data Centers layer: identify QLever (OpenStreetMap, ODbL) and the PNNL data-center dataset on Zenodo (451 Research by S&P Global, CC BY 4.0, free tier only).
   // PR #12165: add NOAA Space Weather Prediction Center (SWPC) for curated planetary K-index investigation discovery sensor.
   // PR #10998: identify the restricted-party feed on its release asset host.
-  sha256: 'd0cb245d3334329d4eb7fd031dc5440132ac5c5fcff99404ce3459acdb2b81b3',
+  sha256: 'aaa4ec06881e38d4abb2b5f295331ced8e72d0d5db0cfd008834ef671f59bbf1',
   // 2026-11-30 (#11558): add GASTAT (www.stats.gov.sa) as the Saudi food-price
   // publisher; its Use Policy allows reuse with attribution.
   // 2026-11-26 (#10837): group the IBGE SIDRA table page and its API host as
@@ -1536,6 +1549,7 @@ const EXCLUDED_HOSTS = new Set([
   'search.yahoo.com',
   'tiles.openfreemap.org',
   'webcams.windy.com',
+  'doi.org',
   'openstreetmap.org',
   'www.openstreetmap.org',
   'protomaps.com',

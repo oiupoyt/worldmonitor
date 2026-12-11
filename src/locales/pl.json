@@ -1111,7 +1111,8 @@
         "fuelShortages": "Niedobory paliwa",
         "liveTankers": "Bieżące pozycje tankowców",
         "hormuzBypass": "Obejście Ormuzu STS",
-        "aiLabs": "Laboratoria Badań AI"
+        "aiLabs": "Laboratoria Badań AI",
+        "allDataCenters": "Wszystkie centra danych"
       },
       "layersTitle": "Warstwy",
       "layerSearch": "Szukaj warstw...",
@@ -1328,7 +1329,8 @@
           "notamAirspace": "Tymczasowe ograniczenia lotów oraz strefy ograniczone, niebezpieczne i zakazane z NOTAM-ów FAA, obowiązujące obecnie lub rozpoczynające się w ciągu 24 godzin",
           "no2Activity": "Kierunek aktywności NO2 z Sentinel-5P dla 167 krajów i 32 klastrów przemysłowych: ostatnie 56-dniowe okno względem tych samych dat w poprzednich latach, po 10% strefie martwej. Zawiera zmodyfikowane dane Copernicus Sentinel.",
           "reservoirLevels": "Poziom lustra wody w strategicznych zbiornikach i jeziorach z satelitarnego lidaru NASA ICESat-2 w porównaniu ze zwykłym poziomem dla danego miesiąca. NASA publikuje każdy przelot około dwóch miesięcy po pomiarze.",
-          "techAILabs": "Korporacyjne, uniwersyteckie, rządowe i pozarządowe laboratoria badań AI"
+          "techAILabs": "Korporacyjne, uniwersyteckie, rządowe i pozarządowe laboratoria badań AI",
+          "allDataCenters": "Każde centrum danych, które mamy zlokalizowane, nie tylko obiekty AI: mapa wolontariuszy OpenStreetMap plus zbiór danych PNNL 2026 (lokalizacje i moc IT z 451 Research by S&P Global). Zasięg jest nierówny w zależności od kraju"
         },
         "notes": {
           "timeAffects": "Wpływ na: Trzęsienia ziemi, Pogoda, Protesty, Przestoje"
@@ -4579,6 +4581,18 @@
       "parent": "PODMIOT NADRZĘDNY",
       "focusAreas": "OBSZARY ZAINTERESOWANIA",
       "labsCount": "{{count}} LABORATORIA"
+    },
+    "allDataCenter": {
+      "title": "Centrum danych",
+      "unnamed": "Nienazwane centrum danych",
+      "operator": "OPERATOR",
+      "country": "KRAJ",
+      "itPower": "MOC IT",
+      "powerSource": "451 Research",
+      "noteOsm": "Zmapowane przez wolontariuszy OpenStreetMap. Zasięg jest nierówny w zależności od kraju, a umieszczenie tutaj nie informuje o tym, co się w nim znajduje.",
+      "note451": "Lokalizacja ze zbioru danych badawczych; nie ma nazwy. Zasięg jest nierówny w zależności od kraju.",
+      "viewOnOsm": "Wyświetl na OpenStreetMap",
+      "dataset": "PNNL Global Data Center Environmental Footprint dataset (CC BY 4.0)"
     }
   },
   "signals": {
