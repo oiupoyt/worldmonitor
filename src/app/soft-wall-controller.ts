@@ -16,7 +16,9 @@ import {
   recordAnonymousWorkspaceCustomization,
   recordBeatPanelViewed,
   WM_BEAT_SOFT_WALL_OPEN_TRIAL,
+  WM_LATEST_BRIEF_OPEN_TRIAL,
   type BeatSoftWallOpenTrialDetail,
+  type LatestBriefOpenTrialDetail,
   type PendingBeatFollowIntent,
   type PendingCountryFollowIntent,
 } from '@/services/soft-wall';
@@ -219,6 +221,7 @@ export class SoftWallController {
   private workspaceSaveSyncCleanup: (() => void) | null = null;
   private workspaceSaveDeferTimer: number | null = null;
   private readonly onBeatOpenTrial: EventListener;
+  private readonly onLatestBriefOpenTrial: EventListener;
   private readonly panelBeatSoftWallFactory: PanelBeatSoftWallFactory | null = null;
 
   constructor(deps: SoftWallControllerDeps) {
@@ -317,8 +320,18 @@ export class SoftWallController {
       if (auth.isPending || auth.user?.id !== userId) return;
       this.deps.openDigestTrialConfirm?.(userId, undefined, 'soft_wall', beatId);
     };
+    this.onLatestBriefOpenTrial = (event: Event): void => {
+      if (this.deps.isDestroyed() || this.deps.isDesktopApp) return;
+      const detail = (event as CustomEvent<LatestBriefOpenTrialDetail>).detail;
+      const userId = typeof detail?.userId === 'string' ? detail.userId : null;
+      if (!userId) return;
+      const auth = this.getAuth();
+      if (auth.isPending || auth.user?.id !== userId) return;
+      this.deps.openDigestTrialConfirm?.(userId, undefined, 'soft_wall');
+    };
     if (typeof window !== 'undefined') {
       window.addEventListener(WM_BEAT_SOFT_WALL_OPEN_TRIAL, this.onBeatOpenTrial);
+      window.addEventListener(WM_LATEST_BRIEF_OPEN_TRIAL, this.onLatestBriefOpenTrial);
     }
   }
 
@@ -426,6 +439,7 @@ export class SoftWallController {
     }
     if (typeof window !== 'undefined') {
       window.removeEventListener(WM_BEAT_SOFT_WALL_OPEN_TRIAL, this.onBeatOpenTrial);
+      window.removeEventListener(WM_LATEST_BRIEF_OPEN_TRIAL, this.onLatestBriefOpenTrial);
     }
     if (this.workspaceSaveDeferTimer !== null) {
       window.clearInterval(this.workspaceSaveDeferTimer);
@@ -443,6 +457,8 @@ export class SoftWallController {
       trackSoftWallSignup(attribution);
       if (attribution === 'workspace-save') {
         void this.confirmWorkspaceSaveSync(userId, gen);
+      } else if (attribution === 'latest-brief-trial') {
+        this.deps.openDigestTrialConfirm?.(userId, undefined, 'soft_wall');
       }
     }
 
