@@ -1326,7 +1326,7 @@
         "liveTankers": "タンカーのライブ位置情報",
         "hormuzBypass": "ホルムズ迂回・瀬取り",
         "aiLabs": "AI研究ラボ",
-        "allDataCenters": "すべてのデータセンター"
+        "allDataCenters": "データセンター"
       },
       "tooltip": {
         "earthquake": "地震",

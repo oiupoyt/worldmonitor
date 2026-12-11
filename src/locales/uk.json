@@ -1488,7 +1488,7 @@
         "liveTankers": "Поточні позиції танкерів",
         "hormuzBypass": "Обхід Ормуза (STS)",
         "aiLabs": "Лабораторії досліджень AI",
-        "allDataCenters": "Усі центри даних"
+        "allDataCenters": "Центри даних"
       },
       "tooltip": {
         "earthquake": "Землетрус",

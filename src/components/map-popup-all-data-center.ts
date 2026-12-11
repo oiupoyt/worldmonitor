@@ -17,7 +17,7 @@ function formatPower(mw: number): string {
 }
 
 /**
- * Popup for a dot of the All Data Centers layer. Name, operator and country are third-party text,
+ * Popup for a dot of the Data Centers layer. Name, operator and country are third-party text,
  * so every string goes through escapeHtml; the OSM link is built from a validated id.
  *
  * Credits: an OSM dot always shows the OpenStreetMap credit (ODbL). Any 451 Research value

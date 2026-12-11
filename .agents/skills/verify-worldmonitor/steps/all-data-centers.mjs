@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { seedProfile, waitForBoot, waitForMap } from './_profile.mjs';
 
-// All Data Centers layer (deck.gl only): the ~660 KB extract is read only after the layer is
+// Data Centers layer (deck.gl only): the ~660 KB extract is read only after the layer is
 // switched on, dots draw at world and city zoom, and a click on a dot opens a popup carrying
 // the OpenStreetMap credit and, where 451 Research data is shown, the S&P Global reprint notice.
 // Run with WM_VERIFY_HEADED=1 (headless always lands on the SVG map, which does not offer this layer).

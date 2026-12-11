@@ -1326,7 +1326,7 @@
         "liveTankers": "실시간 유조선 위치",
         "hormuzBypass": "호르무즈 우회 STS",
         "aiLabs": "AI 연구 랩",
-        "allDataCenters": "모든 데이터센터"
+        "allDataCenters": "데이터 센터"
       },
       "tooltip": {
         "earthquake": "지진",

@@ -74,7 +74,7 @@ export const LAYER_REGISTRY: Record<keyof MapLayers, LayerDefinition> = {
   // ~11,600 OSM + PNNL points drawn as one GPU scatter layer. The SVG and globe renderers paint DOM markers,
   // which would breach their overlay marker budget (#7112), so this layer is deck-only. Free tier only: the 451
   // Research data in it is licensed on that condition, so never give it a `premium` flag.
-  allDataCenters:           def('allDataCenters',           '&#128190;', 'allDataCenters',           'All Data Centers', ['deck']),
+  allDataCenters:           def('allDataCenters',           '&#128190;', 'allDataCenters',           'Data Centers', ['deck']),
   military:                 def('military',                 '&#9992;',   'militaryActivity',         'Military Activity'),
   aircraftEmergencies:       def('aircraftEmergencies',       '&#9888;',   'aircraftEmergencies',      'Aircraft Emergencies', ['svg', 'deck']),
   ais:                      def('ais',                      '&#128674;', 'shipTraffic',              'Ship Traffic'),

@@ -1398,7 +1398,7 @@ export const PROVIDER_IDENTITY_REVIEW = Object.freeze({
   // apex Google News host with its direct www. feed host for Arab News, Citi
   // Newsroom, CP24, CTV News, Haaretz, Jakarta Post and Kathimerini (terms
   // review unchanged).
-  // All Data Centers layer: identify QLever (OpenStreetMap, ODbL) and the PNNL data-center dataset on Zenodo (451 Research by S&P Global, CC BY 4.0, free tier only).
+  // Data Centers layer: identify QLever (OpenStreetMap, ODbL) and the PNNL data-center dataset on Zenodo (451 Research by S&P Global, CC BY 4.0, free tier only).
   // PR #12165: add NOAA Space Weather Prediction Center (SWPC) for curated planetary K-index investigation discovery sensor.
   // PR #10998: identify the restricted-party feed on its release asset host.
   sha256: 'aaa4ec06881e38d4abb2b5f295331ced8e72d0d5db0cfd008834ef671f59bbf1',

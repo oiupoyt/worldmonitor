@@ -51,14 +51,14 @@ describe('categorized tooltip', () => {
     expect(box.querySelector('strong')?.textContent).toBe('Site A');
   });
 
-  it('names the All Data Centers layer on its dots, with country for a 451-only dot', () => {
+  it('names the Data Centers layer on its dots, with country for a 451-only dot', () => {
     const tip = (object: unknown) => {
       const el = document.createElement('div');
       el.innerHTML = host().getCategorizedTooltip({ layer: { id: 'all-data-centers-layer' }, object })!.html;
       return el;
     };
     const osm = tip({ source: 'osm', id: 'w1', name: 'Rack <b>1</b>', operator: 'Acme', country: '' });
-    expect(osm.querySelector('.deckgl-tooltip-category')?.textContent).toContain('All Data Centers');
+    expect(osm.querySelector('.deckgl-tooltip-category')?.textContent).toContain('Data Centers');
     expect(osm.querySelector('strong')?.textContent).toBe('Rack <b>1</b>');
     expect(osm.querySelector('b')).toBeNull();
     expect(osm.textContent).toContain('Acme');
@@ -248,7 +248,7 @@ describe('category glyph layers', () => {
     expect(glyph.props.iconAtlas).toBeInstanceOf(HTMLCanvasElement);
   });
 
-  it('never badges the ~11.6k All Data Centers dots, at any zoom', () => {
+  it('never badges the ~11.6k Data Centers dots, at any zoom', () => {
     expect(glyphIds(6, [marker('all-data-centers-layer', 200)])).toEqual([]);
     expect(glyphIds(6, [marker('datacenters-layer', 200)])).toEqual(['datacenters-layer-category-glyph']);
   });
@@ -286,7 +286,7 @@ describe('category glyph layers', () => {
   });
 });
 
-describe('All Data Centers layer wiring', () => {
+describe('Data Centers layer wiring', () => {
   type LayerHost = Host & {
     allDataCenters: unknown[];
     allDataCentersState: string;

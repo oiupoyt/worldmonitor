@@ -1266,7 +1266,7 @@
         "liveTankers": "Positions des pétroliers en direct",
         "hormuzBypass": "Contournement d’Ormuz STS",
         "aiLabs": "Laboratoires de recherche en IA",
-        "allDataCenters": "Tous les centres de données"
+        "allDataCenters": "Centres de données"
       },
       "tooltip": {
         "earthquake": "Tremblement de terre",

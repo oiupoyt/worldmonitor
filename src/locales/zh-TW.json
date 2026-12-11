@@ -1326,7 +1326,7 @@
         "liveTankers": "油輪即時位置",
         "hormuzBypass": "霍爾木茲繞行與過駁",
         "aiLabs": "AI 研究實驗室",
-        "allDataCenters": "所有資料中心"
+        "allDataCenters": "資料中心"
       },
       "tooltip": {
         "earthquake": "地震",

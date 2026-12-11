@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Rebuilds public/data/data-centers.json, the data behind the "All Data Centers" map layer.
+// Rebuilds public/data/data-centers.json, the data behind the "Data Centers" map layer.
 //
 // Two sources, merged into one list of dots:
 //

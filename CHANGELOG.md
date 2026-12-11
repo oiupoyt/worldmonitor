@@ -6,7 +6,7 @@ All notable changes to World Monitor are documented here.
 
 ### Added
 
-- **All Data Centers map layer** (off by default, free for everyone, WebGL map only): about 11,600 data centers beyond the curated AI sites. Dots come from OpenStreetMap volunteers' map (ODbL, © OpenStreetMap contributors) merged with the PNNL Global Data Center Environmental Footprint dataset, whose locations and IT power are from 451 Research by S&P Global (CC BY 4.0, reprinted with permission of S&P Global). A popup shows the name and operator when mapped, IT power when the dataset has it, a link to the OpenStreetMap object, and the credit for each source. Coverage is uneven by country. The 660 KB data file loads only when the layer is first switched on.
+- **Data Centers map layer** (off by default, free for everyone, WebGL map only): about 11,600 data centers beyond the curated AI sites. Dots come from OpenStreetMap volunteers' map (ODbL, © OpenStreetMap contributors) merged with the PNNL Global Data Center Environmental Footprint dataset, whose locations and IT power are from 451 Research by S&P Global (CC BY 4.0, reprinted with permission of S&P Global). A popup shows the name and operator when mapped, IT power when the dataset has it, a link to the OpenStreetMap object, and the credit for each source. Coverage is uneven by country. The 660 KB data file loads only when the layer is first switched on.
 
 ### Changed
 

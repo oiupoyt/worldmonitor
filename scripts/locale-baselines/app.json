@@ -499,7 +499,7 @@
   "components.deckgl.layers.aiDataCenters": "AI Data Centers",
   "components.deckgl.layers.aiLabs": "AI Research Labs",
   "components.deckgl.layers.aircraftEmergencies": "Aircraft Emergencies",
-  "components.deckgl.layers.allDataCenters": "All Data Centers",
+  "components.deckgl.layers.allDataCenters": "Data Centers",
   "components.deckgl.layers.canadaAlerts": "Canada Alerts",
   "components.deckgl.layers.canadaRoads": "Canada Roads",
   "components.deckgl.layers.centralBanks": "Central Banks",

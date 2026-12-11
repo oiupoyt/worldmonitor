@@ -1326,7 +1326,7 @@
         "liveTankers": "ตำแหน่งเรือบรรทุกน้ำมันแบบสด",
         "hormuzBypass": "เส้นทางเลี่ยงฮอร์มุซ STS",
         "aiLabs": "แล็บวิจัย AI",
-        "allDataCenters": "ศูนย์ข้อมูลทั้งหมด"
+        "allDataCenters": "ศูนย์ข้อมูล"
       },
       "tooltip": {
         "earthquake": "แผ่นดินไหว",
