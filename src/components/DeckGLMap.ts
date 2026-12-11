@@ -3984,22 +3984,25 @@ export class DeckGLMap {
   }
 
   private createAllDataCentersLayer(zoom: number): ScatterplotLayer<DataCenterPoint> {
-    // Muted blue-grey dots (~11.6k), deliberately unlike the purple AI data center squares. Radius grows with
-    // zoom so the world view reads as density and a city view reads as individual sites.
-    const radiusPx = zoom < 4 ? 1.8 : zoom < 7 ? 3 : 4.5;
+    // Muted blue-grey dots (~11.6k), deliberately unlike the purple AI data center squares. At world zoom a
+    // metro's dozens of sites share a few pixels, so dots stay small and translucent there: overlap builds
+    // brightness instead of merging into one solid blob (Europe at 3.3k dots looked fuller than the US at 3.9k).
+    // A city view reads as individual sites.
+    const radiusPx = zoom < 3 ? 1.1 : zoom < 5 ? 1.6 : zoom < 7 ? 2.6 : 4.5;
+    const alpha = zoom < 3 ? 110 : zoom < 5 ? 140 : 170;
     return new ScatterplotLayer<DataCenterPoint>({
       id: 'all-data-centers-layer',
       data: this.allDataCenters,
       getPosition: (d) => [d.lon, d.lat],
       getRadius: radiusPx,
       radiusUnits: 'pixels',
-      getFillColor: [96, 160, 190, 170],
+      getFillColor: [96, 160, 190, alpha],
       stroked: zoom >= 7,
       getLineColor: [20, 30, 40, 160],
       getLineWidth: 1,
       lineWidthUnits: 'pixels',
       pickable: true,
-      updateTriggers: { getRadius: radiusPx },
+      updateTriggers: { getRadius: radiusPx, getFillColor: alpha },
     });
   }
 
