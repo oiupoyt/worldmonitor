@@ -771,7 +771,7 @@
           "no2Activity": "Richting van de NO2-activiteit uit Sentinel-5P voor 167 landen en 32 industriële clusters: het laatste venster van 56 dagen tegenover dezelfde data in voorgaande jaren, na een dode band van 10%. Bevat gewijzigde Copernicus Sentinel-gegevens.",
           "reservoirLevels": "Waterniveau van strategische stuwmeren en meren volgens de satellietlidar ICESat-2 van NASA, vergeleken met het gebruikelijke niveau voor de maand. NASA publiceert elke overkomst ongeveer twee maanden na de meting.",
           "techAILabs": "AI-onderzoekslaboratoria van bedrijven, universiteiten, overheid en non-profitorganisaties",
-          "allDataCenters": "Elk datacenter waarvan we een locatie hebben, niet alleen AI-locaties: kaart van OpenStreetMap-vrijwilligers plus de PNNL 2026-dataset (locaties en IT-vermogen van 451 Research door S&P Global). Coverage verschilt per land"
+          "allDataCenters": "Elk datacentrum waarvoor wij een locatie hebben, niet alleen AI-locaties: kaart van OpenStreetMap-vrijwilligers plus de PNNL 2026-dataset (locaties en IT-vermogen van 451 Research door S&P Global). Grotere punten duiden op meer IT-vermogen, waar 451 Research dat rapporteert. De dekking verschilt per land."
         },
         "notes": {
           "timeAffects": "Beïnvloedt: aardbevingen, weer, protesten, stroomstoringen"

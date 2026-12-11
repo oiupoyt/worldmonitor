@@ -1381,7 +1381,7 @@
           "no2Activity": "NO2-Aktivitätsrichtung aus Sentinel-5P für 167 Länder und 32 Industriecluster: das jüngste 56-Tage-Fenster gegenüber denselben Daten der Vorjahre, nach einem Totband von 10 %. Enthält modifizierte Copernicus-Sentinel-Daten.",
           "reservoirLevels": "Wasserspiegel strategischer Stauseen und Seen aus dem NASA-Satellitenlidar ICESat-2, verglichen mit dem üblichen Stand für den Monat. Die NASA veröffentlicht jeden Überflug etwa zwei Monate nach der Messung.",
           "techAILabs": "Unternehmens-, Universitäts-, Regierungs- und gemeinnützige AI-Forschungslabore",
-          "allDataCenters": "Jedes Rechenzentrum, für das wir einen Standort haben, nicht nur KI-Standorte: OpenStreetMap-Freiwilligenkarte plus PNNL-2026-Datensatz (Standorte und IT-Leistung von 451 Research von S&P Global). Die Abdeckung ist nach Land ungleichmäßig"
+          "allDataCenters": "Alle Rechenzentren, für die wir einen Standort haben – nicht nur KI-Standorte: OpenStreetMap-Freiwillige plus PNNL 2026 Datensatz (Standorte und IT-Leistung von 451 Research von S&P Global). Größere Punkte bedeuten höhere IT-Leistung, wo 451 Research diese meldet. Die Abdeckung ist nach Land ungleich verteilt."
         },
         "notes": {
           "timeAffects": "Betrifft: Erdbeben, Wetter, Proteste, Ausfälle"

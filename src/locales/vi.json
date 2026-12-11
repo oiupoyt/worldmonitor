@@ -1519,7 +1519,7 @@
           "no2Activity": "Hướng hoạt động NO2 từ Sentinel-5P cho 167 quốc gia và 32 cụm công nghiệp: cửa sổ 56 ngày gần nhất so với cùng các ngày trong những năm trước, sau dải chết 10%. Chứa dữ liệu Copernicus Sentinel đã sửa đổi.",
           "reservoirLevels": "Mực mặt nước của các hồ chứa và hồ chiến lược từ lidar vệ tinh ICESat-2 của NASA, so với mực nước thường lệ của tháng. NASA công bố mỗi lượt quét khoảng hai tháng sau khi đo.",
           "techAILabs": "Phòng lab AI của công ty, đại học, chính phủ và tổ chức phi lợi nhuận",
-          "allDataCenters": "Mọi trung tâm dữ liệu chúng tôi có vị trí, không chỉ các trang web AI: bản đồ của các tình nguyện viên OpenStreetMap cộng với bộ dữ liệu PNNL 2026 (vị trí và công suất IT từ 451 Research của S&P Global). Độ bao phủ không đều theo quốc gia"
+          "allDataCenters": "Tất cả các trung tâm dữ liệu có vị trí được ghi lại, không chỉ các trang AI: bản đồ của các tình nguyện viên OpenStreetMap cộng với dataset PNNL 2026 (vị trí và công suất IT từ 451 Research của S&P Global). Các chấm lớn hơn biểu thị công suất IT lớn hơn, nơi 451 Research báo cáo. Phạm vi báo cáo không đều theo quốc gia"
         },
         "notes": {
           "timeAffects": "Ảnh hưởng: Động đất, Thời tiết, Biểu tình, Gián đoạn"

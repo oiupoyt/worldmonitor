@@ -410,7 +410,7 @@
   "components.decisionBrief.title": "Decision brief",
   "components.deckgl.explainLayer": "Explain {{layer}} layer",
   "components.deckgl.layerGuide": "Layer Guide",
-  "components.deckgl.layerHelp.descriptions.allDataCenters": "Every data center we have a location for, not only AI sites: OpenStreetMap volunteers' map plus the PNNL 2026 dataset (locations and IT power from 451 Research by S&P Global). Coverage is uneven by country",
+  "components.deckgl.layerHelp.descriptions.allDataCenters": "Every data center we have a location for, not only AI sites: OpenStreetMap volunteers' map plus the PNNL 2026 dataset (locations and IT power from 451 Research by S&P Global). Larger dots mean more IT power, where 451 Research reports it. Coverage is uneven by country",
   "components.deckgl.layerHelp.descriptions.canadaAlerts": "Provincial public-safety alerts from Alberta Emergency Alert, B.C. Evacuation Orders and Alerts, and SaskAlert",
   "components.deckgl.layerHelp.descriptions.canadaRoads": "Official road incidents, alerts, conditions, closures, construction, and hazards across supported Canadian jurisdictions",
   "components.deckgl.layerHelp.descriptions.ciiChoropleth": "Country Instability Index heat-map — colors countries by score (green=stable, red=critical)",

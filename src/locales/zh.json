@@ -1519,7 +1519,7 @@
           "no2Activity": "Sentinel-5P NO2 活动方向，覆盖 167 个国家和 32 个工业集群：最新 56 天窗口与往年同期日期对比，经 10% 死区处理。包含经修改的 Copernicus Sentinel 数据。",
           "reservoirLevels": "来自 NASA ICESat-2 卫星激光雷达的战略水库和湖泊水面水位，与该月的常年水位对比。NASA 在每次过境测量后约两个月发布数据。",
           "techAILabs": "企业、大学、政府和非营利 AI 研究实验室",
-          "allDataCenters": "我们有位置信息的每个数据中心，不仅限于AI站点：OpenStreetMap志愿者地图加PNNL 2026数据集（位置和IT功率来自451 Research by S&P Global）。各国覆盖范围不均"
+          "allDataCenters": "我们掌握位置信息的所有数据中心，不仅限于AI设施：OpenStreetMap志愿者地图加上PNNL 2026数据集（位置和IT电力数据来自S&P Global旗下的451 Research）。点的大小代表IT电力规模，以451 Research报告的数据为准。各国覆盖情况不均匀"
         },
         "notes": {
           "timeAffects": "影响范围：地震、天气、抗议、中断"

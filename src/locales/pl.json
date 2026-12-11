@@ -1330,7 +1330,7 @@
           "no2Activity": "Kierunek aktywności NO2 z Sentinel-5P dla 167 krajów i 32 klastrów przemysłowych: ostatnie 56-dniowe okno względem tych samych dat w poprzednich latach, po 10% strefie martwej. Zawiera zmodyfikowane dane Copernicus Sentinel.",
           "reservoirLevels": "Poziom lustra wody w strategicznych zbiornikach i jeziorach z satelitarnego lidaru NASA ICESat-2 w porównaniu ze zwykłym poziomem dla danego miesiąca. NASA publikuje każdy przelot około dwóch miesięcy po pomiarze.",
           "techAILabs": "Korporacyjne, uniwersyteckie, rządowe i pozarządowe laboratoria badań AI",
-          "allDataCenters": "Każde centrum danych, które mamy zlokalizowane, nie tylko obiekty AI: mapa wolontariuszy OpenStreetMap plus zbiór danych PNNL 2026 (lokalizacje i moc IT z 451 Research by S&P Global). Zasięg jest nierówny w zależności od kraju"
+          "allDataCenters": "Każde centrum danych, dla którego mamy lokalizację, nie tylko obiekty AI: mapa wolontariuszy OpenStreetMap plus dataset PNNL 2026 (lokalizacje i moc IT z 451 Research by S&P Global). Większe punkty oznaczają większą moc IT, gdzie 451 Research ją podaje. Pokrycie jest nierówne w poszczególnych krajach"
         },
         "notes": {
           "timeAffects": "Wpływ na: Trzęsienia ziemi, Pogoda, Protesty, Przestoje"

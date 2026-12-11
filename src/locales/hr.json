@@ -1691,7 +1691,7 @@
           "no2Activity": "Smjer NO2 aktivnosti iz Sentinel-5P za 167 zemalja i 32 industrijska klastera: najnoviji 56-dnevni prozor u odnosu na iste datume prethodnih godina, nakon mrtve zone od 10 %. Sadrži izmijenjene podatke Copernicus Sentinel.",
           "reservoirLevels": "Razina vodene površine strateških akumulacija i jezera iz satelitskog lidara NASA ICESat-2, u usporedbi s uobičajenom razinom za mjesec. NASA objavljuje svaki prelet otprilike dva mjeseca nakon mjerenja.",
           "techAILabs": "Korporativni, sveučilišni, vladini i neprofitni AI laboratoriji za istraživanje",
-          "allDataCenters": "Svi podatkovni centri za koje imamo lokaciju, ne samo AI lokacije: mapa волонтера OpenStreetMap-a plus PNNL 2026 dataset (lokacije i IT snaga od 451 Research od S&P Global). Pokrivenost je nejednolike po državama"
+          "allDataCenters": "Svaki podatkovni centar za koji imamo lokaciju, ne samo AI mjesta: karta volontera OpenStreetMap-a plus PNNL 2026 dataset (lokacije i IT snaga iz 451 Research od S&P Global). Veće točke označavaju više IT snage gdje 451 Research to izvještava. Pokrivanje je neravnomjerno po državama"
         },
         "notes": {
           "timeAffects": "Utječe na: Zemljotresi, Vrijeme, Protesti, Prekidi"

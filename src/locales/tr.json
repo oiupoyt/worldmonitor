@@ -1529,7 +1529,7 @@
           "no2Activity": "167 ülke ve 32 sanayi kümesi için Sentinel-5P NO2 faaliyet yönü: son 56 günlük pencerenin önceki yılların aynı tarihleriyle karşılaştırması, %10 ölü bant sonrası. Değiştirilmiş Copernicus Sentinel verileri içerir.",
           "reservoirLevels": "Stratejik baraj gölleri ve göllerin su yüzeyi seviyesi, NASA ICESat-2 uydu lidarından, ayın olağan seviyesiyle karşılaştırmalı. NASA her geçişi ölçümden yaklaşık iki ay sonra yayımlar.",
           "techAILabs": "Kurumsal, üniversite, devlet ve kar amacı gütmeyen AI araştırma laboratuvarları",
-          "allDataCenters": "Yalnızca AI sitelerini değil, konumunu bildiğimiz her veri merkezi: OpenStreetMap gönüllülerinin haritası artı PNNL 2026 veri seti (451 Research tarafından S&P Global'den konumlar ve BT gücü). Ülkelere göre kapsama eşitsizdir"
+          "allDataCenters": "Konumu bilinen her veri merkezi, yalnızca yapay zeka siteleri değil: OpenStreetMap gönüllülerinin haritası ve PNNL 2026 veri seti (konumlar ve BT gücü 451 Research tarafından S&P Global'den). Daha büyük noktalar daha fazla BT gücü anlamına gelir; burada 451 Research bunu rapor etmektedir. Kapsama ülkeler arasında düzensizdir."
         },
         "notes": {
           "timeAffects": "Etkiler: Depremler, Hava Durumu, Protestolar, Kesintiler"

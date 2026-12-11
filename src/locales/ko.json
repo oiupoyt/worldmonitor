@@ -1519,7 +1519,7 @@
           "no2Activity": "167개국과 32개 산업 클러스터에 대한 Sentinel-5P NO2 활동 방향: 최근 56일 창을 이전 연도의 같은 날짜와 비교하고 10% 데드밴드를 적용합니다. 수정된 Copernicus Sentinel 데이터를 포함합니다.",
           "reservoirLevels": "NASA ICESat-2 위성 라이다로 측정한 전략 저수지와 호수의 수면 수위를 해당 월의 평년 수위와 비교합니다. NASA는 각 관측 패스를 측정 후 약 두 달 뒤에 공개합니다.",
           "techAILabs": "기업, 대학, 정부 및 비영리 AI 연구 랩",
-          "allDataCenters": "AI 시설뿐 아니라 위치 정보가 있는 모든 데이터센터: OpenStreetMap 자원봉사자 지도와 PNNL 2026 데이터셋(451 Research의 위치 및 IT 전력 정보, S&P Global 제공). 국가별 커버리지는 불균등함"
+          "allDataCenters": "우리가 위치를 파악한 모든 데이터 센터이며, AI 사이트만이 아닙니다: OpenStreetMap 자원봉사자 지도와 PNNL 2026 데이터셋(451 Research의 위치 및 IT 전력 데이터, S&P Global 출판). 더 큰 점은 더 많은 IT 전력을 의미하며, 451 Research가 보고한 경우입니다. 국가별 보도 범위가 불균등합니다."
         },
         "notes": {
           "timeAffects": "영향 대상: 지진, 기상, 시위, 장애"

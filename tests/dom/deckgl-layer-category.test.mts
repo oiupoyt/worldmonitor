@@ -297,7 +297,7 @@ describe('Data Centers layer wiring', () => {
     render(): void;
   };
 
-  it('draws small pickable dots with a stable data array and radius that grows with zoom', () => {
+  it('draws small pickable dots with a stable data array, sized by zoom and IT power', () => {
     const map = Object.create(DeckGLMap.prototype) as LayerHost;
     const data = [{ id: 'n1', source: 'osm', lat: 1, lon: 2, name: '', operator: '', country: '', itPowerMW: null }];
     map.allDataCenters = data;
@@ -307,8 +307,12 @@ describe('Data Centers layer wiring', () => {
     expect(world.props.data).toBe(data);
     expect(world.props.pickable).toBe(true);
     expect(world.props.radiusUnits).toBe('pixels');
-    expect(world.props.getRadius as number).toBeLessThan(city.props.getRadius as number);
-    expect(world.props.getRadius as number).toBeLessThan(4);
+    const radius = (layer: typeof world, mw: number | null) =>
+      (layer.props.getRadius as (d: { itPowerMW: number | null }) => number)({ itPowerMW: mw });
+    expect(radius(world, null)).toBeLessThan(radius(city, null));
+    expect(radius(world, null)).toBeLessThan(4);
+    // Size follows IT power: a 200 MW campus draws larger than a 2 MW hall at the same zoom.
+    expect(radius(city, 200)).toBeGreaterThan(radius(city, 2));
   });
 
   it('requests the data once, and again only after a failure and a layer off/on cycle', async () => {

@@ -183,6 +183,7 @@ import {
   projectChinaCorridorOverlay,
   type ChinaCorridorOverlayProjection,
 } from './map/china-corridor-overlay';
+import { dataCenterDotRadius, orderForDrawing } from './map/data-center-dot-style';
 import {
   updateHotspotEscalation,
   getHotspotEscalation,
@@ -3972,7 +3973,7 @@ export class DeckGLMap {
     this.allDataCentersState = 'loading';
     this.setLayerLoading('allDataCenters', true);
     loadAllDataCenters().then((dataset) => {
-      this.allDataCenters = dataset.features;
+      this.allDataCenters = orderForDrawing(dataset.features);
       this.allDataCentersState = 'ready';
       this.setLayerReady('allDataCenters', dataset.features.length > 0);
       this.render();
@@ -3984,25 +3985,24 @@ export class DeckGLMap {
   }
 
   private createAllDataCentersLayer(zoom: number): ScatterplotLayer<DataCenterPoint> {
-    // Muted blue-grey dots (~11.6k), deliberately unlike the purple AI data center squares. At world zoom a
-    // metro's dozens of sites share a few pixels, so dots stay small and translucent there: overlap builds
-    // brightness instead of merging into one solid blob (Europe at 3.3k dots looked fuller than the US at 3.9k).
-    // A city view reads as individual sites.
-    const radiusPx = zoom < 3 ? 1.1 : zoom < 5 ? 1.6 : zoom < 7 ? 2.6 : 4.5;
-    const alpha = zoom < 3 ? 110 : zoom < 5 ? 140 : 170;
+    // Muted blue-grey dots (~11.6k), deliberately unlike the purple AI data center squares. Size follows
+    // 451 Research IT power where known (see data-center-dot-style). At world zoom dots stay small and
+    // translucent so a metro's dozens of sites read as a hub rather than one solid blanket.
+    const zoomBand = zoom < 3 ? 0 : zoom < 5 ? 1 : zoom < 7 ? 2 : 3;
+    const alpha = zoomBand === 0 ? 110 : zoomBand === 1 ? 140 : 170;
     return new ScatterplotLayer<DataCenterPoint>({
       id: 'all-data-centers-layer',
       data: this.allDataCenters,
       getPosition: (d) => [d.lon, d.lat],
-      getRadius: radiusPx,
+      getRadius: (d) => dataCenterDotRadius(d.itPowerMW, zoom),
       radiusUnits: 'pixels',
       getFillColor: [96, 160, 190, alpha],
-      stroked: zoom >= 7,
+      stroked: zoomBand === 3,
       getLineColor: [20, 30, 40, 160],
       getLineWidth: 1,
       lineWidthUnits: 'pixels',
       pickable: true,
-      updateTriggers: { getRadius: radiusPx, getFillColor: alpha },
+      updateTriggers: { getRadius: zoomBand, getFillColor: alpha },
     });
   }
 

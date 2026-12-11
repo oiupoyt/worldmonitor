@@ -1537,7 +1537,7 @@
           "no2Activity": "Směr aktivity NO2 ze Sentinel-5P pro 167 zemí a 32 průmyslových klastrů: poslední 56denní okno oproti stejným datům v předchozích letech, po 10% mrtvém pásmu. Obsahuje upravená data Copernicus Sentinel.",
           "reservoirLevels": "Výška vodní hladiny strategických nádrží a jezer ze satelitního lidaru NASA ICESat-2 ve srovnání s obvyklou hladinou pro daný měsíc. NASA zveřejňuje každý přelet asi dva měsíce po měření.",
           "techAILabs": "Podniková, univerzitní, státní a nezisková AI výzkumná centra",
-          "allDataCenters": "Všechna datová centra, která máme zmapována, nejen AI sídla: mapa dobrovolníků OpenStreetMap plus dataset PNNL 2026 (lokace a IT výkon z 451 Research od S&P Global). Pokrytí se liší podle zemí"
+          "allDataCenters": "Každé datové centrum, jehož umístění máme, nejen weby s AI: mapa od dobrovolníků OpenStreetMap a dataset PNNL 2026 (umístění a IT výkon z 451 Research od S&P Global). Větší tečky znamenají větší IT výkon, kde jej 451 Research hlásí. Pokrytí se liší podle země"
         },
         "notes": {
           "timeAffects": "Ovlivňuje: Zemětřesení, Počasí, Protesty, Výpadky"

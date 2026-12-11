@@ -771,7 +771,7 @@
           "no2Activity": "Riktning för NO2-aktivitet från Sentinel-5P för 167 länder och 32 industrikluster: det senaste 56-dagarsfönstret mot samma datum tidigare år, efter ett dödband på 10 %. Innehåller modifierade Copernicus Sentinel-data.",
           "reservoirLevels": "Vattenytans nivå i strategiska magasin och sjöar från NASA:s satellitlidar ICESat-2, jämfört med den vanliga nivån för månaden. NASA publicerar varje passage ungefär två månader efter mätningen.",
           "techAILabs": "AI-forskningslaboratorier inom näringslivet, universitet, regering och ideella organisationer",
-          "allDataCenters": "Alla datacenter vi har en plats för, inte bara AI-platser: OpenStreetMap-frivilligas karta plus PNNL 2026-datauppsättningen (platser och IT-effekt från 451 Research av S&P Global). Täckningen är ojämn per land"
+          "allDataCenters": "Alla datacenter vi har en plats för, inte bara AI-webbplatser: OpenStreetMap-volontärers karta plus PNNL 2026-datasetet (platser och IT-effekt från 451 Research av S&P Global). Större prickar betyder mer IT-effekt, där 451 Research rapporterar det. Rapporteringen varierar mellan länder"
         },
         "notes": {
           "timeAffects": "Påverkar: Jordbävningar, väder, protester, avbrott"

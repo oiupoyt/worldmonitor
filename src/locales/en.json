@@ -1764,7 +1764,7 @@
           "infraCablesFull": "Major undersea fiber optic cables (20 backbone routes)",
           "infraPipelinesFull": "Oil/gas pipelines (Nord Stream, TAPI, etc.)",
           "infraDatacentersFull": "AI compute clusters >=10,000 GPUs only",
-          "allDataCenters": "Every data center we have a location for, not only AI sites: OpenStreetMap volunteers' map plus the PNNL 2026 dataset (locations and IT power from 451 Research by S&P Global). Coverage is uneven by country",
+          "allDataCenters": "Every data center we have a location for, not only AI sites: OpenStreetMap volunteers' map plus the PNNL 2026 dataset (locations and IT power from 451 Research by S&P Global). Larger dots mean more IT power, where 451 Research reports it. Coverage is uneven by country",
           "transportShipping": "Live vessel positions from ship transponders",
           "transportDelays": "Airport delays, ground stops, and NOTAM closures",
           "naturalEventsFull": "Earthquakes (USGS) + storms, fires, volcanoes, floods (NASA EONET)",

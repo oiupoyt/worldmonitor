@@ -1677,7 +1677,7 @@
           "no2Activity": "Sentinel-5P NO2-aktivitás iránya 167 országra és 32 ipari klaszterre: a legutóbbi 56 napos ablak az előző évek azonos dátumaihoz képest, 10%-os holtsáv után. Módosított Copernicus Sentinel adatokat tartalmaz.",
           "reservoirLevels": "Stratégiai víztározók és tavak vízfelszínének szintje a NASA ICESat-2 műholdas lidarja alapján, a hónapra jellemző szinthez viszonyítva. A NASA minden áthaladást nagyjából két hónappal a mérés után tesz közzé.",
           "techAILabs": "Vállalati, egyetemi, kormányzati és nonprofit AI kutatólaboratóriumok",
-          "allDataCenters": "Minden olyan adatközpont, amelynek helyéről tudomásunk van, nem csak AI-helyek: az OpenStreetMap önkénteseinek térképe és a PNNL 2026 adatkészlet (helyek és IT-teljesítmény az 451 Research S&P Global adataiból). Az országonkénti lefedettség egyenlőtlen"
+          "allDataCenters": "Minden olyan adatközpont, amelynek helye ismert, nem csak AI-webhelyek: az OpenStreetMap önkéntesek térképe és a PNNL 2026 adatkészlet (helyek és IT energiaellátás a 451 Research S&P Global adataiból). A nagyobb pontok nagyobb IT energiaellátást jelölnek, ahol a 451 Research erről beszámol. Az országok közötti lefedettség egyenetlen"
         },
         "notes": {
           "timeAffects": "Érintett: Földrengések, Időjárás, Tüntetések, Leállások"
