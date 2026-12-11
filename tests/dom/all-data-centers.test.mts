@@ -85,7 +85,7 @@ describe('loadAllDataCenters', () => {
   afterEach(() => vi.unstubAllGlobals());
 
   it('fetches the static extract once and caches the promise', async () => {
-    const fetchMock = vi.fn(async () => new Response(JSON.stringify(SAMPLE), { status: 200 }));
+    const fetchMock = vi.fn(async (_url: string) => new Response(JSON.stringify(SAMPLE), { status: 200 }));
     vi.stubGlobal('fetch', fetchMock);
     const [a, b] = await Promise.all([loadAllDataCenters(), loadAllDataCenters()]);
     await loadAllDataCenters();
